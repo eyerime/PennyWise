@@ -25,7 +25,7 @@ and few-shot examples.
 
 ## Run locally
 ```bash
-git clone https://github.com/FelixDaCoding/PennyWise.git
+git clone https://github.com/eyerime/PennyWise.git
 cd PennyWise
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
